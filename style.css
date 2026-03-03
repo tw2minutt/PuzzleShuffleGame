@@ -1,0 +1,172 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f0efef;
+    line-height: 1.6;
+    font-size: 14px;
+    line-height: 1.6;
+    text-align: center;
+    display: flex;
+    justify-content: center;
+}
+
+.container {
+    margin: 50px;
+    background-color: white;
+    padding: 20px;
+    border-radius: 5px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 20px;
+    width: 1200px;
+}
+
+#start-btn {
+    background-color: rgb(4, 167, 4);
+    color:white;
+    padding: 15px 20px;
+    border: 1px solid blue;
+    border-radius: 10px;
+    display: flex;
+    align-self: center;
+    cursor: pointer;
+}
+
+#end-btn {
+    background-color: rgb(255, 0, 76);
+    color:white;
+    padding: 15px 20px;
+    font-size: 13px;
+    border: 1px solid blue;
+    border-radius: 10px;
+    display: flex;
+    align-self: center;
+    cursor: pointer;
+    display: none;
+}
+
+.puzzle-interface {
+    display: flex;
+    flex-direction: row;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    margin-top: 50px;
+}
+
+.card-container {
+    display: grid;
+    grid-template-columns: repeat(4, 3fr);
+    gap: 3px;
+    background-color: #f0efef;
+}
+
+.card {
+    width: 100px;
+    height: 120px;
+    border: 1px solid blue;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: cadetblue;
+    border-radius: 10px;
+    margin: 5px;
+    font-size: 18px;
+}
+
+.empty {
+    background: black;
+}
+
+.selected {
+    background-color: black !important; /* ô đang chọn sẽ có nền đen */
+}
+
+.right-interface {
+    display: flex;
+    position: relative;
+    bottom: 28px;
+    flex-direction: column;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.timer-interface {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: rgb(202, 252, 202);
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 2px 3px 5px rgba(0, 0, 0, 0.2);
+}
+
+.button-instruction {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: #f0efef;
+    padding: 10px;
+    border-radius: 5px;
+    box-shadow: 2px 3px 5px rgba(0, 0, 0, 0.2);
+    gap: 10px;
+}
+
+.wasd-key {
+    display: grid;
+    grid-template-columns: repeat(3, 60px);
+    gap: 5px;
+}
+
+.arrow-key {
+    display: grid;
+    grid-template-columns: repeat(3, 60px);
+    gap: 5px;
+}
+
+.arrow-key div {
+    background-color: #bebcbc;
+    border-radius: 3px;
+    padding: 10px 0 10px 0;
+}
+
+.wasd-key div {
+    background-color: #bebcbc;
+    border-radius: 3px;
+    padding: 10px 0 10px 0;
+}
+
+.up-key {
+    grid-column: 2;
+}
+/* A S D ở hàng dưới */ 
+.left-key { grid-column: 1; } 
+.down-key { grid-column: 2; } 
+.right-key { grid-column: 3; }
+
+table {
+    width: 100%;
+}
+
+table{
+    border: 1px solid black;
+    border-collapse: collapse;
+}
+
+th, td { 
+    border: 1px solid #333; 
+    padding: 8px;
+    text-align: center; 
+}
+
+table thead tr:first-child{
+    background-color: #bebcbc;
+}
